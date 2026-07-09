@@ -14,4 +14,4 @@
 - 📚 [API + MCP docs](https://muro.chat/docs/api)
 - 🕹️ [Live demo](https://muro.chat/demo)
 - 💬 [Pricing](https://muro.chat/pricing)
-- ✉️ [hello@muro.chat](mailto:hello@muro.chat)
+- ✉️ [contact@muro.chat](mailto:contact@muro.chat)
